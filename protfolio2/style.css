@@ -1,0 +1,371 @@
+body{
+    /* background: linear-gradient(to bottom,rgb(211, 99, 216)); */
+    margin: 10;
+    background-color: rgb(157, 206, 237);
+
+}
+
+#header{
+    display: flex;
+    justify-content: space-between;
+    /* text-align: end; */
+    background-color: rgb(187, 212, 224);
+    padding: 1.2rem;
+}
+
+#shadow{
+    text-shadow: 2px 2px 20px rgba(0,0,0,1);
+}
+
+#ul{
+    display: flex;
+    justify-content:space-between;
+    /* text-align: end; */
+    list-style: none;
+}
+
+#summary{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(142, 209, 238);
+
+    animation: thick 2s linear ;
+    
+}
+@keyframes thick{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+}
+
+#profileimage{
+
+    width: 300px;
+    height: 400px;
+    border-radius: 10%;
+
+    animation: thick 2s linear ;
+    
+}
+@keyframes thick{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+
+}
+
+.aboutme{
+    background-color: rgb(143, 181, 223);
+    padding-left: 150px;
+    padding-right: 150px;
+
+    animation: thick 4s linear ;
+    
+}
+@keyframes thick{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+}
+
+section{
+    padding: 25px;
+}
+
+/* #para{
+    display: flex;
+    text-align: center;
+    padding-left: 100px;
+    padding-right: 100px;
+} */
+
+#box3{
+
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    padding-left: 70px;
+    padding-right: 70px;
+}
+
+.box{
+    background-color: rgb(189, 202, 205);
+    height:120px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.technicalskills{
+    background-color: rgb(126, 169, 233);
+
+    animation: thick 6s linear ;
+    
+}
+@keyframes thick{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+}
+
+
+#techmain{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    padding-left: 200px;
+    padding-right: 200px;
+    /* background-color: aquamarine; */
+    border-radius: 20px;
+}
+
+.dev{
+    /* display:flex;
+    justify-content: center; */
+
+    background-color: rgb(189, 202, 205);
+    height:170px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.projects{
+    background-color: rgb(147, 173, 229);
+    /* display: flex; */
+    /* grid-template-columns: 20px 20px 20px; */
+    /* grid-column: auto; */
+    animation: pro 8s linear ;
+    
+}
+@keyframes pro{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+}
+
+
+.gridd{
+    display: grid;
+    grid-template-columns: 25em 25em;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    /* height: 5vh; */
+    /* width: 80%; */ */
+    margin: auto;
+    padding-left: 15%;
+    grid-row: 2;
+
+}
+
+/* .box{
+    border: 10px;
+    border-color: rgb(231, 218, 218);
+    background-color: rgb(115, 221, 203);
+    border-radius: 10px;
+    width: 380px;
+    height: auto;
+} */
+
+#git{
+    padding-left: 15%;
+    padding-right: 15%;
+
+    animation: thick 10s linear ;
+    
+}
+@keyframes thick{
+    from{
+        opacity: 0;
+        transform: translatey(50px);   
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0px);
+    }
+}
+
+
+#connect{
+    display: flex;
+    gap: 20%;
+}
+
+.info:active{
+    transition: scale;
+    background-color: rgb(128, 181, 210);
+   border-radius: 20px;
+    margin: 20px;
+    cursor: pointer;
+    /* row-gap: 10px;
+    column-gap: 10px; */
+}
+
+#textarea{
+    background-color: rgb(152, 191, 237);
+    margin: auto;
+    padding: 60px;
+    border-radius: 10px;
+    width: 500px;
+    height: 300px;
+    align-items: center;
+    text-align: center;
+}
+
+#footer{
+    padding: 30px;
+    border: 5px;
+    background-color: rgb(102, 162, 227);
+    display: flex;
+    justify-content: space-between;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+#profileimage:hover{
+    /* border-radius: 500px; */
+    background-color: blueviolet;
+    cursor: pointer;
+    
+}
+
+#but:hover{
+    background-color: rgb(159, 159, 233);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#focus:focus {
+    background-color: rgb(136, 150, 206);
+    outline: none;
+}
+
+#active:active {
+    color: red; 
+    text-decoration: underline; 
+}
+
+.info:active {
+    color: rgb(11, 45, 118);
+    cursor: pointer;
+
+}
+
+.shadow-pop-tr {
+	-webkit-animation: shadow-pop-tr 0.3s cubic-bezier(0.470, 0.000, 0.745, 0.715) both;
+	        animation: shadow-pop-tr 0.3s cubic-bezier(0.470, 0.000, 0.745, 0.715) both;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2025-10-10 12:22:58
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation shadow-pop-tr
+ * ----------------------------------------
+ */
+@-webkit-keyframes shadow-pop-tr {
+  0% {
+    -webkit-box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
+            box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
+    -webkit-transform: translateX(0) translateY(0);
+            transform: translateX(0) translateY(0);
+  }
+  100% {
+    -webkit-box-shadow: 1px -1px #3e3e3e, 2px -2px #3e3e3e, 3px -3px #3e3e3e, 4px -4px #3e3e3e, 5px -5px #3e3e3e, 6px -6px #3e3e3e, 7px -7px #3e3e3e, 8px -8px #3e3e3e;
+            box-shadow: 1px -1px #3e3e3e, 2px -2px #3e3e3e, 3px -3px #3e3e3e, 4px -4px #3e3e3e, 5px -5px #3e3e3e, 6px -6px #3e3e3e, 7px -7px #3e3e3e, 8px -8px #3e3e3e;
+    -webkit-transform: translateX(-8px) translateY(8px);
+            transform: translateX(-8px) translateY(8px);
+  }
+}
+@keyframes shadow-pop-tr {
+  0% {
+    -webkit-box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
+            box-shadow: 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e, 0 0 #3e3e3e;
+    -webkit-transform: translateX(0) translateY(0);
+            transform: translateX(0) translateY(0);
+  }
+  100% {
+    -webkit-box-shadow: 1px -1px #3e3e3e, 2px -2px #3e3e3e, 3px -3px #3e3e3e, 4px -4px #3e3e3e, 5px -5px #3e3e3e, 6px -6px #3e3e3e, 7px -7px #3e3e3e, 8px -8px #3e3e3e;
+            box-shadow: 1px -1px #3e3e3e, 2px -2px #3e3e3e, 3px -3px #3e3e3e, 4px -4px #3e3e3e, 5px -5px #3e3e3e, 6px -6px #3e3e3e, 7px -7px #3e3e3e, 8px -8px #3e3e3e;
+    -webkit-transform: translateX(-8px) translateY(8px);
+            transform: translateX(-8px) translateY(8px);
+  }
+}
+
+
+
+
+
+@media screen {max-width: 600px;}
+{
+    body{
+        font-size: 1em;
+        /* display: flex;
+        align-items: center; */
+        justify-content: center;
+    }
+    #header{
+        flex-direction: column;
+    } 
+    #summary{
+        /* flex-direction: column; */
+    }
+    .aboutme{
+        flex-direction: column;
+        flex-direction: row;
+    }
+
+   .technicalskills{
+    flex-direction: column;
+    padding-left: 0%;
+    /* padding-right: 0%; */
+   } 
+
+   #techmain{
+    display: flex;
+    flex-direction: column;
+    padding-right: 300%;
+   }
+
+   .gridd{
+     grid-template-columns: 25em;
+
+   }
+
+   img{
+    height: auto;
+   }
+}
+
